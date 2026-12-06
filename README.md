@@ -1,7 +1,7 @@
-# ☀️ The Sun and the Earth, today
+# ☀️ Nuestro hoy · Our today
 
 <p align="center">
-  <img src="docs/inicio.jpg" width="100%" alt="El Sol, la Tierra y Marte en 3D sobre un fondo de estrellas, con el título «El Sol y la Tierra, hoy»" />
+  <img src="docs/inicio.jpg" width="100%" alt="El Sol, la Tierra y Marte en 3D sobre un fondo de estrellas, con el título «Nuestro hoy»" />
 </p>
 
 Una web en 3D donde el Sol, la Tierra y Marte se ven como están hoy. Nada está dibujado a mano: lo que ves se fotografió desde la órbita en las últimas horas.
